@@ -10,6 +10,7 @@ public class ConsoleOutInputHandler implements OutInputHandler {
         return IO.readln(message);
     }
 
+    @Override
     public LocalDate promptLocalDate(String message) {
         boolean isValid = false;
         LocalDate userValueToLocalDate = null;
@@ -27,6 +28,7 @@ public class ConsoleOutInputHandler implements OutInputHandler {
         return userValueToLocalDate;
     }
 
+    @Override
     public double promptDouble(String message) {
         boolean isValid = false;
         double userValueToDouble = 0;
@@ -47,10 +49,12 @@ public class ConsoleOutInputHandler implements OutInputHandler {
         return userValueToDouble;
     }
 
+    @Override
     public void info(String message) {
         IO.println(message);
     }
 
+    @Override
     public int menu() {
         boolean isValid = false;
         int selectedValue = 0;
